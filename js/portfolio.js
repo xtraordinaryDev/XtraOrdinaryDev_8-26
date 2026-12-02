@@ -12,7 +12,7 @@
 
   // Scroll the full-page screenshot down while the pointer rests on it,
   // then ease back to the top when it leaves.
-  document.querySelectorAll('.pw-viewport').forEach(function (vp) {
+  document.querySelectorAll('.pw-viewport, .pw-phone-screen').forEach(function (vp) {
     var img = vp.querySelector('img');
     if (!img) return;
 
@@ -33,7 +33,7 @@
 
   if (!finePointer) return;
 
-  document.querySelectorAll('.pw-frame').forEach(function (el) {
+  document.querySelectorAll('.pw-frame, .pw-phone').forEach(function (el) {
     el.addEventListener('mousemove', function (e) {
       var b = el.getBoundingClientRect();
       var px = (e.clientX - b.left) / b.width - 0.5;
