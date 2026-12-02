@@ -2345,16 +2345,21 @@ video {
   .home-hero-video .hero-gifts { display: none; }
 }
 @media (max-width: 767px) {
-  /* the hero is only 390px tall here, so the tree stays small and low to clear the headline */
-  .home-hero-video .hero-tree { right: 10px; bottom: calc(5% + 6px); width: 92px; }
-  .home-hero-video .hero-tree--left { display: none; }
-  .home-hero-video .hero-drift { height: 40px; }
+  /* taller hero on phones for the season so both trees fit below the headline */
+  .home-hero-video video { height: 560px; }
+  .home-hero-video .home-hero-overlay { align-items: flex-start; padding-top: 72px; }
+  .home-hero-video .hero-tree { right: 8px; bottom: calc(5% + 10px); width: 128px; }
+  .home-hero-video .hero-tree--left { left: 6px; width: 104px; bottom: calc(5% + 8px); }
+  .home-hero-video .hero-gifts { display: block; right: 136px; width: 72px; bottom: calc(5% + 8px); }
+  .home-hero-video .hero-drift { height: 44px; }
   .xmas-lights { height: 26px; } .xmas-lights i { width: 8px; height: 12px; margin-top: 8px; }
 }
 @media (max-width: 420px) {
-  /* 230px hero: no room for a tree beside the headline, the snow still falls */
-  .home-hero-video .hero-tree { display: none; }
-  .xmas-pill { display: none; }
+  .home-hero-video video { height: 540px; }
+  .home-hero-video .hero-tree { width: 112px; }
+  .home-hero-video .hero-tree--left { width: 92px; }
+  .home-hero-video .hero-gifts { right: 118px; width: 60px; }
+  .xmas-pill { font-size: 11px; padding: 6px 12px; }
 }
 
 /* Previous Work: phone-style frame for mobile-first products (Nouri). Hover scrolls the page, like .pw-frame. */
